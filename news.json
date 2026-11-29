@@ -1,37 +1,45 @@
 {
-  "updated": "29.11.2026 11:03",
+  "updated": "29.11.2026 22:28",
   "items": [
     {
       "cat": "iqtisod",
       "date": "29.11.2026",
-      "title": "Yevroparlament 2027-yil byudjetini muhokama qildi",
-      "excerpt": "Yevroparlament aʼzolari yalpi majlisda Yevropa Ittifoqining 2027-yilgi byudjeti böyiça qabul qilingan dastlabki taklifni muhokama qildi. Kelgusi yil uçun moliyaviy…",
-      "url": "https://uza.uz/oz/posts/yevroparlament-2027-yil-byudjetini-muhokama-qildi_946373",
-      "source": "UzA"
-    },
-    {
-      "cat": "iqtisod",
-      "date": "28.11.2026",
-      "title": "“O‘zbekistonda 2027-yil tadbirkorlikni qo‘llab-quvvatlash bo‘yicha favqulodda holatdagi yil deb e’lon qilindi” — Markaziy bank raisi",
-      "excerpt": "Davlat dasturlaridagi barcha moliyaviy va nomoliyaviy vositalar yil oxirigacha qayta ko‘rib chiqiladi. Kredit olishda kafillik berish mexanizmining ulushini kamida o‘n…",
-      "url": "https://daryo.uz/2026/11/28/ozbekistonda-2027-yil-tadbirkorlikni-qollab-quvvatlash-boyicha-favqulodda-holatdagi-yil-deb-elon-qilindi-markaziy-bank-raisi/",
+      "title": "Toshkentda bir oilani sharmanda qilmaslik evaziga 40 ming dollar olgan er-xotin ushlandi",
+      "excerpt": "Ular boshqa bir oilani buzish va ularni omma oldida ovoza qilib, ayrim sir saqlanishi lozim boʻlgan maʼlumotlarni oshkor etish bilan qoʻrqitib pul talab qilgan va uni…",
+      "url": "https://daryo.uz/2026/11/29/toshkentda-bir-oilani-sharmanda-qilmaslik-evaziga-40-ming-dollar-olgan-er-xotin-ushlandi/",
       "source": "Daryo.uz"
     },
     {
+      "cat": "buxgalteriya",
+      "date": "29.11.2026",
+      "title": "Toshkentda sud fuqaroni 2,2 mln so‘m jarimaga tortdi va 26 dona somsani yo‘q qilish haqida qaror chiqardi",
+      "excerpt": "Toshkentda sud 25 yoshli somsa sotuvchini ro‘yxatdan o‘tmay tadbirkorlik bilan shug‘ullangani uchun 2,2 mln so‘m jarimaga tortdi, 140 ming so‘m pulini davlatga o‘tkazish…",
+      "url": "https://www.gazeta.uz/oz/2026/11/29/entrepreneurship/",
+      "source": "Gazeta.uz"
+    },
+    {
       "cat": "iqtisod",
-      "date": "28.11.2026",
-      "title": "Ilon Maskning boyligi bir kunda qariyb 40 mlrdga ko‘paydi",
-      "excerpt": "Amerikalik tadbirkor Bloomberg milliarderlar indeksida birinchi o‘rinni egallab turibdi. Nasdaq fond birjasida uning SpaceX va Tesla aksiyalari narxi oshdi.",
-      "url": "https://daryo.uz/2026/11/28/ilon-maskning-boyligi-bir-kunda-qariyb-40-mlrdga-kopaydi/",
+      "date": "29.11.2026",
+      "title": "Hafta yakuni: poyabzallarni tamg‘alash, ochilgan G‘ishtko‘prik posti va aviakompaniyalarga yangi imtiyozlar",
+      "excerpt": "Spot hafta davomida O‘zbekiston va dunyoda ro‘y bergan biznes, texnologiya va iqtisodiyotga oid muhim hamda qiziqarli maʼlumotlarni to‘pladi.",
+      "url": "https://www.spot.uz/oz/2026/11/29/week-summary48/",
+      "source": "Spot.uz"
+    },
+    {
+      "cat": "iqtisod",
+      "date": "29.11.2026",
+      "title": "Janubiy Koreyada saratonni erta aniqlamagan shifokor 268 ming dollar tovon toʻlaydi",
+      "excerpt": "Shifokor saraton tufayli mehnat qobiliyatini yo‘qotgan bemorga kompensatsiyadan tashqari har oy qariyb 1 200 dollar to‘lab boradi.",
+      "url": "https://daryo.uz/2026/11/29/janubiy-koreyada-saratonni-erta-aniqlamagan-shifokor-268-ming-dollar-tovon-tolaydi/",
       "source": "Daryo.uz"
     },
     {
       "cat": "soliq",
       "date": "28.11.2026",
-      "title": "O‘zbekistonda bojxona bojlarini to‘lashdan bo‘yin tovlaganlik uchun jinoiy javobgarlik belgilanishi mumkin",
-      "excerpt": "Pirotexnika buyumlarining qonunga xilof muomalasi bilan bog‘liq ayrim jinoyatlar bo‘yicha surishtiruv vakolatlarini bojxona organlariga o‘tkazish ham ko‘zda tutilgan.",
-      "url": "https://daryo.uz/2026/11/28/ozbekistonda-bojxona-bojlarini-tolashdan-boyin-tovlaganlik-uchun-jinoiy-javobgarlik-belgilanishi-mumkin/",
-      "source": "Daryo.uz"
+      "title": "O‘zbekistonda bojxona bojlarini to‘lashdan qasddan bo‘yin tovlaganlik uchun jinoiy javobgarlik belgilanmoqda",
+      "excerpt": "O‘zbekistonda soliqlar bilan bir qatorda bojxona bojlarini to‘lashdan qasddan bo‘yin tovlaganlik uchun ham jinoiy javobgarlik joriy etilmoqda. Shuningdek, pirotexnika…",
+      "url": "https://www.gazeta.uz/oz/2026/11/28/boj/",
+      "source": "Gazeta.uz"
     },
     {
       "cat": "iqtisod",
@@ -55,14 +63,6 @@
       "title": "Xodimlarga ishdan bo‘shatish haqidagi buyruqni SMS orqali yuborishga ruxsat berilishi mumkin",
       "excerpt": "Shuningdek, hujjatlarni elektron pochta, “Yagona milliy mehnat tizimi\"dagi shaxsiy kabinet yoki kelishilgan boshqa internet dasturlari orqali yuborish taklif etilmoqda.",
       "url": "https://www.spot.uz/oz/2026/11/27/work-progress/",
-      "source": "Spot.uz"
-    },
-    {
-      "cat": "soliq",
-      "date": "27.11.2026",
-      "title": "Aviayoqilg‘i aksizdan ozod etiladi, narxi jahon narxiga bog‘lanadi",
-      "excerpt": "Havo kemalari, dvigatellar va agregatlar ijarasiga QQSning nol stavkasi qo‘llaniladi, ehtiyot qismlar uchun boj imtiyozi 2040-yilgacha uzaytiriladi.",
-      "url": "https://www.spot.uz/oz/2026/11/27/no-excise-duty/",
       "source": "Spot.uz"
     }
   ]
