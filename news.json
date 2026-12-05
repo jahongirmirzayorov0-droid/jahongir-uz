@@ -1,29 +1,45 @@
 {
-  "updated": "05.12.2026 01:26",
+  "updated": "05.12.2026 16:35",
   "items": [
     {
       "cat": "iqtisod",
       "date": "05.12.2026",
-      "title": "Dam olish kunlari qaysi banklar ishlaydi? Ro‘yxat",
-      "excerpt": "Jami 24 ta bank valyuta ayirboshlash va pul o‘tkazmalari shoxobchalarini ishga tushiradi.",
-      "url": "https://www.spot.uz/oz/2026/12/05/banks-weekend/",
+      "title": "Kredit shartlari sizni qoniqtirmayaptimi? Uni Octobank’da qulay shartlarda qayta moliyalashtiring",
+      "excerpt": "Agar amaldagi kreditingiz shartlari sizni qoniqtirmayotgan bo‘lsa, ularni Octobank’da qayta moliyalashtirish orqali o‘zgartirishingiz mumkin.",
+      "url": "https://daryo.uz/2026/12/05/kredit-shartlari-sizni-qoniqtirmayaptimi-uni-octobankda-qulay-shartlarda-qayta-moliyalashtiring/",
+      "source": "Daryo.uz"
+    },
+    {
+      "cat": "soliq",
+      "date": "05.12.2026",
+      "title": "O‘zbekistonda 10 oyda ijara shartnomalari bo‘yicha 1,2 trln so‘mdan ortiq soliq hisoblandi",
+      "excerpt": "Jismoniy shaxslar o‘rtasidagi ijara shartnomalari soni bir yilda 52,7 foizga oshgan. Talabalarga uy-joyini ijaraga bergan mulk egalariga 73 mlrd so‘mlik soliq imtiyozi…",
+      "url": "https://daryo.uz/2026/12/05/ozbekistonda-10-oyda-ijara-shartnomalari-boyicha-1-2-trln-somdan-ortiq-soliq-hisoblandi/",
+      "source": "Daryo.uz"
+    },
+    {
+      "cat": "iqtisod",
+      "date": "05.12.2026",
+      "title": "Jahon matbuoti şarhi",
+      "excerpt": "Xalqaro moliya korporatsiyasi tomonidan biznesni kreditlaş hajmini kengaytiriş, Yevropa Ittifoqida iqtisodiy rivojlaniş darajasi past hududlarni qöllab-quvvatlaş…",
+      "url": "https://review.uz/uz/post/jahon-matbuoti-sharhi-7-12-2026",
+      "source": "Review.uz"
+    },
+    {
+      "cat": "iqtisod",
+      "date": "05.12.2026",
+      "title": "Tadbirkorlar yil davomida tavsiya qilgan kitoblar",
+      "excerpt": "Ro‘yxatdan tadbirkorlar tavsiya qilgan badiiy asarlar, shaxsiy rivojlanish va biznesni boshqarishga oid kitoblar o‘rin olgan.",
+      "url": "https://www.spot.uz/oz/2026/12/05/books/",
       "source": "Spot.uz"
     },
     {
       "cat": "iqtisod",
-      "date": "04.12.2026",
-      "title": "Prezident Jahon banki rahbariyatini qabul qildi",
-      "excerpt": "Bank vakillari O‘zbekistonda amalga oshirilayotgan islohotlar sur’atini yuqori baholadi. Yirik mintaqaviy loyihalarni amalga oshirish masalalari ham muhokama qilindi.",
-      "url": "https://daryo.uz/2026/12/04/prezident-jahon-banki-rahbariyatini-qabul-qildi/",
-      "source": "Daryo.uz"
-    },
-    {
-      "cat": "iqtisod",
-      "date": "04.12.2026",
-      "title": "O‘zbekistonda qiymati 15 mln dollargacha bo‘lgan loyihalarni Vazirlar Mahkamasi qarori bilan tasdiqlash talab etilmaydi",
-      "excerpt": "2027-yil 1-apreldan investitsiyaviy va infratuzilmaviy loyihalarni qiymatiga qarab amalga oshirishning yangi tartibi joriy etiladi. Tarmoq ilmiy-texnik kengashlari…",
-      "url": "https://daryo.uz/2026/12/04/ozbekistonda-qiymati-15-mln-dollargacha-bolgan-loyihalarni-vazirlar-mahkamasi-qarori-bilan-tasdiqlash-talab-etilmaydi/",
-      "source": "Daryo.uz"
+      "date": "05.12.2026",
+      "title": "Loyiha va davlat xaridlari ekspertizasiga sun’iy intellekt joriy etiladi, “eng arzon narx” mezonidan esa voz kechiladi",
+      "excerpt": "O‘zbekistonda investitsiya va infratuzilma loyihalari hamda davlat xaridlarini ekspertizadan o‘tkazishga “AI-Expertiza” sun’iy intellekt tizimi joriy etiladi. 15 mln…",
+      "url": "https://www.gazeta.uz/oz/2026/12/05/ekspertiza/",
+      "source": "Gazeta.uz"
     },
     {
       "cat": "soliq",
@@ -31,22 +47,6 @@
       "title": "Hisob palatasi samarasiz soliq imtiyozlarini bekor qilishni taklif qildi",
       "excerpt": "Palata 104 ta normativ hujjatdagi soliq imtiyozlarini past samarali deb baholadi. Ularni qayta ko‘rib chiqish, ayrimlarini qisqartirish yoki bekor qilish tavsiya etildi.",
       "url": "https://www.spot.uz/oz/2026/12/04/inefficient-tax-benefits/",
-      "source": "Spot.uz"
-    },
-    {
-      "cat": "iqtisod",
-      "date": "04.12.2026",
-      "title": "O‘zbekistonda dollar kursi ketma-ket uchinchi kun ko‘tarildi",
-      "excerpt": "Markaziy bank xorijiy valyutalarning o‘zbek so‘miga nisbatan 5-dekabrda amalda bo‘ladigan qiymatini e’lon qildi.",
-      "url": "https://daryo.uz/2026/12/04/ozbekistonda-dollar-kursi-ketma-ket-uchinchi-kotarildi/",
-      "source": "Daryo.uz"
-    },
-    {
-      "cat": "soliq",
-      "date": "04.12.2026",
-      "title": "Pensionerlar uchun mol-mulk solig‘i imtiyozi oshirilishi mumkin",
-      "excerpt": "Hisob palatasi pensionerlarga mol-mulk solig‘i bo‘yicha imtiyoz qo‘llanadigan uy-joy maydonini 60 kv metrdan 200 kv metrgacha oshirishni taklif qildi. Bu 63% pensionerni…",
-      "url": "https://www.spot.uz/oz/2026/12/04/tax-exemption/",
       "source": "Spot.uz"
     }
   ]
