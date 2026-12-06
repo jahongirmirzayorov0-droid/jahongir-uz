@@ -1,12 +1,36 @@
 {
-  "updated": "06.12.2026 00:58",
+  "updated": "06.12.2026 16:29",
   "items": [
     {
-      "cat": "soliq",
-      "date": "05.12.2026",
-      "title": "Pensionerlar uchun mol-mulk solig‘i imtiyozini kengaytirish taklif qilindi",
-      "excerpt": "Hisob palatasi tashabbusi pensiya yoshidagi fuqarolarning katta qismini qo‘llab-quvvatlashi va mahalliy byudjet daromadlarini kamaytirishi mumkin.",
-      "url": "https://daryo.uz/2026/12/05/pensionerlar-uchun-mol-mulk-soligi-imtiyozini-kengaytirish-taklif-qilindi/",
+      "cat": "iqtisod",
+      "date": "06.12.2026",
+      "title": "Hafta yakuni: Yangi O‘zbekiston partiyasi, Sirdaryoga Turon nomi berilishi va gaz “zapravkalar” faoliyatiga cheklov",
+      "excerpt": "Spot hafta davomida O‘zbekiston va dunyoda ro‘y bergan biznes, texnologiya va iqtisodiyotga oid muhim hamda qiziqarli maʼlumotlarni to‘pladi.",
+      "url": "https://www.spot.uz/oz/2026/12/06/week-summary49/",
+      "source": "Spot.uz"
+    },
+    {
+      "cat": "iqtisod",
+      "date": "06.12.2026",
+      "title": "O‘zbekistonda yillik inflyatsiya 7 foizgacha pasaydi",
+      "excerpt": "Noyabrda suyultirilgan gaz narxi 150 foizga, bodring 45,9 foizga, pomidor esa 38,4 foizga qimmatlashdi.",
+      "url": "https://daryo.uz/2026/12/06/ozbekistonda-yillik-inflyatsiya-7-foizgacha-pasaydi/",
+      "source": "Daryo.uz"
+    },
+    {
+      "cat": "iqtisod",
+      "date": "06.12.2026",
+      "title": "“Davlat xususiy biznes bilan raqobatlashmasligi kerak”. Raqobat qo‘mitasi — islohotlar natijalari haqida",
+      "excerpt": "Raqobat qo‘mitasi 30 yilligi munosabati bilan islohotlar natijalarini sarhisob qildi. Davlat ishtirokidagi korxonalar soni 47% ga qisqargan, tadbirkorlar soni 67% ga…",
+      "url": "https://www.gazeta.uz/oz/2026/12/06/competition-uzbekistan/",
+      "source": "Gazeta.uz"
+    },
+    {
+      "cat": "buxgalteriya",
+      "date": "06.12.2026",
+      "title": "Pensiyani kartada oluvchilarga 1 foizlik ustama qayta ko‘rib chiqilishi mumkin",
+      "excerpt": "Hisob palatasi pensiya to‘lovlari bilan bog‘liq xarajatlarni kamaytirish uchun amaldagi rag‘batlantirish mexanizmini o‘zgartirishni taklif qildi.",
+      "url": "https://daryo.uz/2026/12/06/pensiyani-kartada-oluvchilarga-1-foizlik-ustama-qayta-korib-chiqilishi-mumkin/",
       "source": "Daryo.uz"
     },
     {
@@ -18,27 +42,11 @@
       "source": "Review.uz"
     },
     {
-      "cat": "iqtisod",
-      "date": "05.12.2026",
-      "title": "Tadbirkorlar yil davomida tavsiya qilgan kitoblar",
-      "excerpt": "Ro‘yxatdan tadbirkorlar tavsiya qilgan badiiy asarlar, shaxsiy rivojlanish va biznesni boshqarishga oid kitoblar o‘rin olgan.",
-      "url": "https://www.spot.uz/oz/2026/12/05/books/",
-      "source": "Spot.uz"
-    },
-    {
-      "cat": "iqtisod",
-      "date": "05.12.2026",
-      "title": "Loyiha va davlat xaridlari ekspertizasiga sun’iy intellekt joriy etiladi, “eng arzon narx” mezonidan esa voz kechiladi",
-      "excerpt": "O‘zbekistonda investitsiya va infratuzilma loyihalari hamda davlat xaridlarini ekspertizadan o‘tkazishga “AI-Expertiza” sun’iy intellekt tizimi joriy etiladi. 15 mln…",
-      "url": "https://www.gazeta.uz/oz/2026/12/05/ekspertiza/",
-      "source": "Gazeta.uz"
-    },
-    {
-      "cat": "iqtisod",
-      "date": "05.12.2026",
-      "title": "Dam olish kunlari qaysi banklar ishlaydi? Ro‘yxat",
-      "excerpt": "Jami 24 ta bank valyuta ayirboshlash va pul o‘tkazmalari shoxobchalarini ishga tushiradi.",
-      "url": "https://www.spot.uz/oz/2026/12/05/banks-weekend/",
+      "cat": "soliq",
+      "date": "04.12.2026",
+      "title": "Hisob palatasi samarasiz soliq imtiyozlarini bekor qilishni taklif qildi",
+      "excerpt": "Palata 104 ta normativ hujjatdagi soliq imtiyozlarini past samarali deb baholadi. Ularni qayta ko‘rib chiqish, ayrimlarini qisqartirish yoki bekor qilish tavsiya etildi.",
+      "url": "https://www.spot.uz/oz/2026/12/04/inefficient-tax-benefits/",
       "source": "Spot.uz"
     }
   ]
