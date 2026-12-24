@@ -1,6 +1,38 @@
 {
-  "updated": "24.12.2026 14:55",
+  "updated": "24.12.2026 23:24",
   "items": [
+    {
+      "cat": "iqtisod",
+      "date": "24.12.2026",
+      "title": "Energetika vazirining vakolatlari kengaytirildi. Iqtisodiyot vazirligi javobgarlik to‘g‘risida ogohlantirildi",
+      "excerpt": "Energetika vaziriga bosh vazir o‘rinbosari maqomi berildi, unga uchta vazirlik rahbarlarining sohaga oid o‘rinbosarlari bo‘ysunadi. Prezident Moliya vazirligining…",
+      "url": "https://www.gazeta.uz/oz/2026/12/24/ministry-of-energy-uzb/",
+      "source": "Gazeta.uz"
+    },
+    {
+      "cat": "iqtisod",
+      "date": "24.12.2026",
+      "title": "O‘zbekistonga benzin importi dekabr oyida to‘rt baravardan ziyod oshdi",
+      "excerpt": "Mahalliy zavodlarda benzin ishlab chiqarish hajmi ham qariyb ikki baravar oshirildi. Ichki bozordagi talabdan kelib chiqib, benzin importini hozirgiga nisbatan yana 2–3…",
+      "url": "https://daryo.uz/2026/12/24/ozbekistonga-benzin-importi-dekabr-oyida-tort-baravardan-ziyod-oshdi/",
+      "source": "Daryo.uz"
+    },
+    {
+      "cat": "iqtisod",
+      "date": "24.12.2026",
+      "title": "Xitoyning dvigatel eksportiga cheklovlari Rossiyadan ko‘ra Ukrainaga ko‘proq zarar yetkazdi — FT",
+      "excerpt": "Avvaliga Kiyev cheklovlar joriy etilishini ijobiy qarshi olgandi. Ammo Pekinning qarori Ukrainaning o‘zida ham dvigatel taqchilligiga sabab bo‘layotgani aytilmoqda.",
+      "url": "https://daryo.uz/2026/12/24/xitoyning-dvigatel-eksportiga-cheklovlari-rossiyadan-kora-ukrainaga-koproq-zarar-yetkazdi-ft/",
+      "source": "Daryo.uz"
+    },
+    {
+      "cat": "iqtisod",
+      "date": "24.12.2026",
+      "title": "Kanadada naqd pul qolmadimi?",
+      "excerpt": "Kanada aholisi raqamli xizmat işlamay qolişidan xavotirlanib, naqd pul zaxirasiga köproq eʼtibor qarata boşladi. Mamlakat Markaziy banki bayram oldi odatdagidan farqli…",
+      "url": "https://uza.uz/oz/posts/kanadada-naqd-pul-qolmadimi_963834",
+      "source": "UzA"
+    },
     {
       "cat": "soliq",
       "date": "24.12.2026",
@@ -8,46 +40,6 @@
       "excerpt": "O‘zbekistonda ixtiyoriy pensiya badallarini hisobvaraqda kamida 12 oy saqlash sharti bilan JSHDSdan ozod qilish taklif etilmoqda. 2025-yilda 2900 ga yaqin fuqaro pensiya…",
       "url": "https://www.gazeta.uz/oz/2026/12/24/savings-accounts/",
       "source": "Gazeta.uz"
-    },
-    {
-      "cat": "iqtisod",
-      "date": "24.12.2026",
-      "title": "Farmatsevtika: xorijiy investitsiyalar, texnologiyalar transferi va qöşma loyihalar",
-      "excerpt": "Yil sarhisobi",
-      "url": "https://uza.uz/oz/posts/farmatsevtika-xorijiy-investitsiyalar-texnologiyalar-transferi-va-qoshma-loyihalar_963602",
-      "source": "UzA"
-    },
-    {
-      "cat": "soliq",
-      "date": "24.12.2026",
-      "title": "Soliq qo‘mitasi tadbirkorlarni soxta xabarnomalardan ogohlantirdi",
-      "excerpt": "Xabarnomalardagi havolalar orqali foydalanuvchilarning qurilmalariga virus yoki boshqa zararli dasturlar yuklab olinishi mumkin.",
-      "url": "https://daryo.uz/2026/12/24/soliq-qomitasi-tadbirkorlarni-soxta-xabarnomalardan-ogohlantirdi/",
-      "source": "Daryo.uz"
-    },
-    {
-      "cat": "iqtisod",
-      "date": "24.12.2026",
-      "title": "O‘zbekiston investitsiya loyihalari uchun tashqi qarz limitini 60% ga oshiradi. Mablag‘lar nimaga yo‘naltiriladi?",
-      "excerpt": "2027-yilda O‘zbekiston investitsiya loyihalari uchun tashqi qarz limitini $2,5 mlrd dan $4 mlrd gacha oshiradi. Ustuvor yo‘nalishlar orasida pulli yo‘llar, metro…",
-      "url": "https://www.gazeta.uz/oz/2026/12/24/debt-limit-uzbekistan/",
-      "source": "Gazeta.uz"
-    },
-    {
-      "cat": "iqtisod",
-      "date": "24.12.2026",
-      "title": "NKMK Muruntov konida oltin miqdori kam ma’danlarni qayta ishlaydigan 729,7 mln dollarlik zavod qurilishini boshladi",
-      "excerpt": "Navoiy kon-metallurgiya kombinati Muruntov konida oltin miqdori kam bo‘lgan ma’danlarni qayta ishlash uchun 729,7 mln dollarlik 8-gidrometallurgiya zavodini qurishga…",
-      "url": "https://www.gazeta.uz/oz/2026/12/24/muruntov/",
-      "source": "Gazeta.uz"
-    },
-    {
-      "cat": "iqtisod",
-      "date": "24.12.2026",
-      "title": "So‘mda qarz jalb qilish valyuta xatarlarini kamaytiradi — Iqtisodiyot va moliya vazirligi",
-      "excerpt": "2027-yilda qarz jalb qilishning umumiy limiti 85 trln so‘m etib belgilanmoqda. Uning kamida 45% ini milliy valyutada jalb qilish rejalashtirilgan.",
-      "url": "https://www.spot.uz/oz/2026/12/24/public-debt/",
-      "source": "Spot.uz"
     }
   ]
 }
