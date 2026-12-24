@@ -1,60 +1,52 @@
 {
-  "updated": "24.12.2026 06:12",
+  "updated": "24.12.2026 14:55",
   "items": [
     {
-      "cat": "iqtisod",
+      "cat": "soliq",
       "date": "24.12.2026",
-      "title": "Jahon matbuoti şarhi",
-      "excerpt": "Xitoy va Yevropa Ittifoqining AQŞ tomonidan yarimötkazgiçlar eksportiga nisbatan çeklovlarni kuçaytiriş çoralariga qarşi çiqişi, AQŞda antratsit importiga 100 foizlik…",
-      "url": "https://review.uz/uz/post/jahon-matbuoti-sharhi-24-12-2026",
-      "source": "Review.uz"
+      "title": "O‘zbekistonda ishlayotgan pensionerlar uchun soliq imtiyozi shartlari qayta ko‘rib chiqilishi mumkin",
+      "excerpt": "O‘zbekistonda ixtiyoriy pensiya badallarini hisobvaraqda kamida 12 oy saqlash sharti bilan JSHDSdan ozod qilish taklif etilmoqda. 2025-yilda 2900 ga yaqin fuqaro pensiya…",
+      "url": "https://www.gazeta.uz/oz/2026/12/24/savings-accounts/",
+      "source": "Gazeta.uz"
     },
     {
       "cat": "iqtisod",
       "date": "24.12.2026",
-      "title": "Qaşqadaryo viloyatini 2027-yilda rivojlantiriş rejalari körib çiqildi",
-      "excerpt": "Prezident Şavkat Mirziyoyev Qaşqadaryo viloyati iqtisodiyotini jadal rivojlantiriş, investitsiyalarni köpaytiriş va aholi daromadini oşiriş çora-tadbirlari yuzasidan…",
-      "url": "https://uza.uz/oz/posts/qashqadaryo-viloyatini-2027-yilda-rivojlantirish-rejalari-korib-chiqildi_963428",
+      "title": "Farmatsevtika: xorijiy investitsiyalar, texnologiyalar transferi va qöşma loyihalar",
+      "excerpt": "Yil sarhisobi",
+      "url": "https://uza.uz/oz/posts/farmatsevtika-xorijiy-investitsiyalar-texnologiyalar-transferi-va-qoshma-loyihalar_963602",
       "source": "UzA"
     },
     {
-      "cat": "iqtisod",
-      "date": "23.12.2026",
-      "title": "Abdug‘ani Sanginov “O‘zbekneftgaz” aksiyadorlik jamiyati boshqaruvi raisi lavozimidan ozod etildi",
-      "excerpt": "U prezident taqdimnomasiga binoan jamiyat kengashining qarori bilan o‘z faoliyatida yo‘l qo‘ygan kamchiliklari hamda kuz-qish mavsumiga tayyorgarlik ishlarini qoniqarsiz…",
-      "url": "https://daryo.uz/2026/12/23/abdugani-sanginov-ozbekneftgaz-aksiyadorlik-jamiyati-boshqaruvi-raisi-lavozimidan-ozod-etildi/",
-      "source": "Daryo.uz"
-    },
-    {
-      "cat": "iqtisod",
-      "date": "23.12.2026",
-      "title": "O‘zbekiston va Saudiya Arabistoni yana 20 mlrd dollarlik investitsiya loyihalarini amalga oshirish masalasini muhokama qildi",
-      "excerpt": "Saudiya Arabistoni valiahd shahzodasi Saida Mirziyoyevaga alohida yuksak ehtirom ko‘rsatib, ikki mamlakat o‘rtasidagi yaqin sheriklik munosabatlari jadal…",
-      "url": "https://daryo.uz/2026/12/23/ozbekiston-va-saudiya-arabistoni-yana-20-mlrd-dollarlik-investitsiya-loyihalarini-amalga-oshirish-masalasini-muhokama-qildi/",
-      "source": "Daryo.uz"
-    },
-    {
-      "cat": "buxgalteriya",
-      "date": "23.12.2026",
-      "title": "“Master reja qurilishdagi jadallashuv va bosh reja o‘rtasidagi ko‘prikka aylanmoqda”. Ekspertlar — shaharlar rivojini qanday rejalashtirish haqida",
-      "excerpt": "Urban Lab uchrashuvida mahalliy va xorijiy ekspertlar master rejalarni bosh rejalar bilan bog‘lash, quruvchi va aholi manfaatlarini uyg‘unlashtirish hamda yangi tumanlar…",
-      "url": "https://www.gazeta.uz/oz/2026/12/23/urban-lab/",
-      "source": "Gazeta.uz"
-    },
-    {
       "cat": "soliq",
-      "date": "23.12.2026",
-      "title": "O‘zbekistonda marketpleys va agregatorlar YATT va o‘zini o‘zi band qilganlardan soliq ushlab qoladi",
-      "excerpt": "O‘zbekistonda 2027-yildan marketpleys va agregatorlarni YATT va o‘zbandlarning soliq agentlari sifatida tan olish rejalashtirilyapti. Ular aylanmadan olinadigan soliqni…",
-      "url": "https://www.gazeta.uz/oz/2026/12/23/tax-agent/",
+      "date": "24.12.2026",
+      "title": "Soliq qo‘mitasi tadbirkorlarni soxta xabarnomalardan ogohlantirdi",
+      "excerpt": "Xabarnomalardagi havolalar orqali foydalanuvchilarning qurilmalariga virus yoki boshqa zararli dasturlar yuklab olinishi mumkin.",
+      "url": "https://daryo.uz/2026/12/24/soliq-qomitasi-tadbirkorlarni-soxta-xabarnomalardan-ogohlantirdi/",
+      "source": "Daryo.uz"
+    },
+    {
+      "cat": "iqtisod",
+      "date": "24.12.2026",
+      "title": "O‘zbekiston investitsiya loyihalari uchun tashqi qarz limitini 60% ga oshiradi. Mablag‘lar nimaga yo‘naltiriladi?",
+      "excerpt": "2027-yilda O‘zbekiston investitsiya loyihalari uchun tashqi qarz limitini $2,5 mlrd dan $4 mlrd gacha oshiradi. Ustuvor yo‘nalishlar orasida pulli yo‘llar, metro…",
+      "url": "https://www.gazeta.uz/oz/2026/12/24/debt-limit-uzbekistan/",
       "source": "Gazeta.uz"
     },
     {
-      "cat": "buxgalteriya",
-      "date": "23.12.2026",
-      "title": "Qirg‘iziston va O‘zbekiston pensiya tayinlashda mehnat stajini qo‘shib hisoblashni yo‘lga qo‘yishi mumkin",
-      "excerpt": "Qirg‘iziston parlamenti qo‘mitasi pensiya tayinlashda ikki davlatdagi sug‘urta stajini qo‘shib hisoblash to‘g‘risidagi kelishuvni ratifikatsiya qilish haqidagi qonun…",
-      "url": "https://www.spot.uz/oz/2026/12/23/pension-kyrgyzstan/",
+      "cat": "iqtisod",
+      "date": "24.12.2026",
+      "title": "NKMK Muruntov konida oltin miqdori kam ma’danlarni qayta ishlaydigan 729,7 mln dollarlik zavod qurilishini boshladi",
+      "excerpt": "Navoiy kon-metallurgiya kombinati Muruntov konida oltin miqdori kam bo‘lgan ma’danlarni qayta ishlash uchun 729,7 mln dollarlik 8-gidrometallurgiya zavodini qurishga…",
+      "url": "https://www.gazeta.uz/oz/2026/12/24/muruntov/",
+      "source": "Gazeta.uz"
+    },
+    {
+      "cat": "iqtisod",
+      "date": "24.12.2026",
+      "title": "So‘mda qarz jalb qilish valyuta xatarlarini kamaytiradi — Iqtisodiyot va moliya vazirligi",
+      "excerpt": "2027-yilda qarz jalb qilishning umumiy limiti 85 trln so‘m etib belgilanmoqda. Uning kamida 45% ini milliy valyutada jalb qilish rejalashtirilgan.",
+      "url": "https://www.spot.uz/oz/2026/12/24/public-debt/",
       "source": "Spot.uz"
     }
   ]
