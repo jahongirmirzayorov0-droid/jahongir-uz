@@ -1,6 +1,22 @@
 {
-  "updated": "31.12.2026 02:05",
+  "updated": "31.12.2026 10:23",
   "items": [
+    {
+      "cat": "iqtisod",
+      "date": "31.12.2026",
+      "title": "Oʻzbekiston banklarida muammoli kreditlar 27 trln soʻmga yaqinlashdi",
+      "excerpt": "Qarz oluvchi tomonidan o‘z vaqtida qaytarilmayotgan kreditlarning qariyb 70 foizi davlat ulushi mavjud banklar hissasiga toʻgʻri keldi.",
+      "url": "https://daryo.uz/2026/12/31/ozbekiston-banklarida-muammoli-kreditlar-27-trln-somga-yaqinlashdi/",
+      "source": "Daryo.uz"
+    },
+    {
+      "cat": "soliq",
+      "date": "31.12.2026",
+      "title": "O‘zbekistonda soliqni hisoblab chiqarish va to‘lashning soddalashtirilgan tartibi joriy etiladi",
+      "excerpt": "Umumiy ovqatlanish, savdo va xizmat ko‘rsatish sohalarida mazkur tartibni tanlagan soliq to‘lovchilar uchun soliq stavkasi 6 foiz, foyda solig‘i stavkasi esa nol foiz…",
+      "url": "https://daryo.uz/2026/12/31/ozbekistonda-soliqni-hisoblab-chiqarish-va-tolashning-soddalashtirilgan-tartibi-joriy-etiladi/",
+      "source": "Daryo.uz"
+    },
     {
       "cat": "iqtisod",
       "date": "30.12.2026",
@@ -24,22 +40,6 @@
       "excerpt": "Sun’iy intellektdan foydalanib sodir etilayotgan kibertahdidlar kuchayishi fonida Markaziy bank banklar xavfsizligiga qo‘yiladigan talablarni kuchaytirdi. Regulyator…",
       "url": "https://www.gazeta.uz/oz/2026/12/30/banks/",
       "source": "Gazeta.uz"
-    },
-    {
-      "cat": "iqtisod",
-      "date": "30.12.2026",
-      "title": "O‘zbekiston Orol dengizi havzasidagi loyihalarga 5,6 mlrd dollargacha mablag‘ jalb qilmoqchi",
-      "excerpt": "Prezidentga O‘zbekistonning 2027−2029-yillarda Orolni qutqarish xalqaro jamg‘armasiga raisligi davrida ilgari surishni rejalashtirayotgan tashabbuslari taqdim etildi…",
-      "url": "https://www.gazeta.uz/oz/2026/12/30/aral/",
-      "source": "Gazeta.uz"
-    },
-    {
-      "cat": "soliq",
-      "date": "30.12.2026",
-      "title": "1-yanvardan uy-joy va yer egalarini qanday soliq özgarişlari kutmoqda?",
-      "excerpt": "Soliq va byudjet siyosatining 2027-yilga möljallangan asosiy yönalişlariga muvofiq qabul qilingan qonun bilan uy-joy va yer soliği stavkalarining qayta körib çiqilişi…",
-      "url": "https://uza.uz/oz/posts/1-yanvardan-uy-joy-va-yer-egalarini-qanday-soliq-ozgarishlari-kutmoqda_966133",
-      "source": "UzA"
     }
   ]
 }
