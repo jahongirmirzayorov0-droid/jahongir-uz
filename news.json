@@ -1,6 +1,30 @@
 {
-  "updated": "01.01.2027 02:13",
+  "updated": "01.01.2027 10:44",
   "items": [
+    {
+      "cat": "iqtisod",
+      "date": "01.01.2027",
+      "title": "Navoiy – sanoat kooperatsiyasi, eksport va yuqori texnologiyalar markazi",
+      "excerpt": "Sarhisob",
+      "url": "https://uza.uz/oz/posts/navoiy-sanoat-kooperatsiyasi-eksport-va-yuqori-texnologiyalar-markazi_966382",
+      "source": "UzA"
+    },
+    {
+      "cat": "iqtisod",
+      "date": "01.01.2027",
+      "title": "O‘tgan yilda xorijda og‘ir vaziyatda qolgan o‘zbekistonliklarga 750 ming dollarlik moddiy yordam berildi",
+      "excerpt": "Odam savdosidan jabr ko‘rgan 350 nafarga yaqin fuqaroga yordam berilgan hamda 100 nafarga yaqin fuqaroning pasporti ish beruvchilardan qaytarib olingan.",
+      "url": "https://daryo.uz/2027/01/01/otgan-yilda-xorijda-ogir-vaziyatda-qolgan-ozbekistonliklarga-750-ming-dollarlik-moddiy-yordam-berildi/",
+      "source": "Daryo.uz"
+    },
+    {
+      "cat": "iqtisod",
+      "date": "01.01.2027",
+      "title": "Tramp Xitoy avtomobillari importini 2042-yilgacha taqiqladi",
+      "excerpt": "Jami toʻrtta davlat avomobillarini AQSHga olib kirishga taqiq qoʻyildi. Qonun milliy xavfsizlik va ish oʻrinlarini saqlab qolish boʻyicha xavotirlar sabab qabul qilindi.",
+      "url": "https://daryo.uz/2027/01/01/tramp-xitoy-avtomobillari-importini-2042-yilgacha-taqiqladi/",
+      "source": "Daryo.uz"
+    },
     {
       "cat": "iqtisod",
       "date": "31.12.2026",
@@ -18,22 +42,6 @@
       "source": "Daryo.uz"
     },
     {
-      "cat": "iqtisod",
-      "date": "31.12.2026",
-      "title": "Ipoteka krediti miqdori Toshkentda 600, viloyatlarda 475 mln so‘mgacha oshiriladi",
-      "excerpt": "Bu imkoniyat boshlang‘ich badalning kamida 25 foizini to‘laganlarga beriladi, 15 foiz to‘laganlar uchun limit avvalgidek 480 mln so‘m bo‘lib qoladi. Aholini uy-joy bilan…",
-      "url": "https://daryo.uz/2026/12/31/ipoteka-krediti-miqdori-toshkentda-600-viloyatlarda-475-mln-somgacha-oshiriladi/",
-      "source": "Daryo.uz"
-    },
-    {
-      "cat": "iqtisod",
-      "date": "31.12.2026",
-      "title": "2026-yilda farzandli bo‘lgan o‘zbek shou-biznesi vakillari (foto, video)",
-      "excerpt": "Bu yil xonanda Jahongir Otajonov 8-marta, qiziqchi Valijon Shamshiyev 13-bor ota bo‘ldi.",
-      "url": "https://daryo.uz/2026/12/31/2026-yilda-farzandli-bolgan-ozbek-shou-biznesi-vakillari-foto-video/",
-      "source": "Daryo.uz"
-    },
-    {
       "cat": "soliq",
       "date": "31.12.2026",
       "title": "O‘zbekistonda 1-apreldan o‘zini o‘zi band qilganlar uchun ijtimoiy soliq to‘lash majburiy bo‘ladi",
@@ -48,14 +56,6 @@
       "excerpt": "“Toshkent-Humo” aeroporti yonida 45 gektarda avtomotosport majmuasi quriladi, 2030-yilgacha poyga texnikasi bojxona boji va utilizatsiya yig‘imidan ozod etiladi. Sport…",
       "url": "https://www.gazeta.uz/oz/2026/12/31/avtomototransport/",
       "source": "Gazeta.uz"
-    },
-    {
-      "cat": "iqtisod",
-      "date": "30.12.2026",
-      "title": "Yangi yil bayramida qaysi banklar ishlaydi? Ro‘yxat",
-      "excerpt": "Jami 25 ta bank valyuta ayirboshlash va pul o‘tkazmalari shoxobchalarini ishga tushiradi.",
-      "url": "https://www.spot.uz/oz/2026/12/30/banks-holidays/",
-      "source": "Spot.uz"
     }
   ]
 }
